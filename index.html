@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ponto Afeto — Moda feita à mão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="decoracao.css">
 </head>
 <body>
@@ -28,13 +31,81 @@
     </nav>
   </header>
 
+  <section class="apresentacao" aria-label="Destaques da Ponto Afeto">
+    <div class="apresentacao-conteudo">
+      <p class="selo">MODA FEITA À MÃO</p>
+      <h1>Peças que carregam <em>afeto</em> em cada ponto.</h1>
+      <p class="descricao">
+        Crochê artesanal, cores marcantes e design exclusivo para momentos
+        especiais e para o dia a dia.
+      </p>
+      <div class="acoes-apresentacao">
+        <a class="botao-principal" href="#catalogo">Conheça as peças</a>
+        <a class="botao-catalogo" href="catalogo-ponto-afeto.pdf" target="_blank" rel="noopener noreferrer">
+          Ver catálogo completo
+        </a>
+      </div>
+    </div>
+
+    <div class="carrossel">
+      <div class="carrossel-faixa" id="carrosselFaixa">
+        <article class="slide ativo">
+          <img src="conjunto-vermelho.jpeg" alt="Conjunto vermelho de crochê">
+          <div class="slide-legenda">
+            <small>CONJUNTOS</small>
+            <strong>Conjunto Vermelho</strong>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="top-vermelho-floral.jpeg" alt="Cropped vermelho estampado de crochê">
+          <div class="slide-legenda">
+            <small>CROPPEDS</small>
+            <strong>Cropped Vermelho Estampado</strong>
+          </div>
+        </article>
+        <article class="slide">
+          <img src="bolero-cinza.jpeg" alt="Bolero cinza de crochê">
+          <div class="slide-legenda">
+            <small>NOVA PEÇA</small>
+            <strong>Bolero Cinza</strong>
+          </div>
+        </article>
+      </div>
+
+      <button class="carrossel-seta anterior" type="button" aria-label="Slide anterior" onclick="mudarSlide(-1)">&#10094;</button>
+      <button class="carrossel-seta proximo" type="button" aria-label="Próximo slide" onclick="mudarSlide(1)">&#10095;</button>
+      <div class="carrossel-indicadores" id="indicadores"></div>
+    </div>
+  </section>
+
+  <section class="cabecalho-catalogo" aria-label="Catálogo de peças">
+    <div>
+      <p>COLEÇÃO PONTO AFETO</p>
+      <h2>Escolha sua próxima peça</h2>
+    </div>
+    <a href="catalogo-ponto-afeto.pdf" target="_blank" rel="noopener noreferrer">
+      Abrir catálogo em PDF
+    </a>
+  </section>
+
   <main class="catalogo" id="catalogo"></main>
 
   <footer class="rodape">
     <div class="rodape-grid">
-      <div>
-        <strong>PONTO AFETO</strong>
-        <p>Peças artesanais em crochê sob encomenda.</p>
+      <div class="historia-marca">
+        <div class="marca-rodape">
+          <div>
+            <p class="titulo-rodape">NOSSA HISTÓRIA</p>
+            <strong>Ponto Afeto nasceu do carinho feito à mão</strong>
+            <p>
+              O crochê transformou-se em uma forma de guardar afetos, criar histórias
+              e dar vida a peças únicas. Entre fios, formas e cores, a Ponto Afeto
+              acredita em moda artesanal feita com cuidado, personalidade e presença
+              em cada detalhe.
+            </p>
+          </div>
+          <img src="logo.jpeg" alt="Logo Ponto Afeto">
+        </div>
       </div>
       <div>
         <p class="titulo-rodape">NAVEGAR</p>
@@ -45,7 +116,7 @@
       </div>
       <div>
         <p class="titulo-rodape">CONTATO</p>
-        <a href="https://www.instagram.com/ponto_afeto0/" target="_blank">@ponto_afeto0</a>
+        <a href="https://www.instagram.com/?hl=pt-br" target="_blank" rel="noopener noreferrer">@ponto_afeto0</a>
         <a id="whats1" target="_blank">(11) 91305-8944</a>
         <a id="whats2" target="_blank">(11) 93081-6339</a>
       </div>

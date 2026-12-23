@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ponto Afeto — Moda feita à mão</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="logo-area">
+      <img src="logo.jpeg" alt="Logo Ponto Afeto">
+      <span>PONTO AFETO</span>
+    </div>
+
+    <nav class="menu">
+      <button onclick="filtrar('Tudo')">Tudo</button>
+      <button onclick="filtrar('Casacos')">Casacos</button>
+      <button onclick="filtrar('Conjuntos')">Conjuntos</button>
+      <button onclick="filtrar('Blusas e Croppets')">Blusas</button>
+      <button onclick="filtrar('Calças')">Calças</button>
+      <button onclick="filtrar('Saias')">Saias</button>
+      <button onclick="filtrar('Biquínis')">Biquínis</button>
+      <button onclick="filtrar('Bolsas')">Bolsas</button>
+      <button onclick="filtrar('Chaveiros')">Chaveiros</button>
+      <button onclick="filtrar('Amigurumi')">Amigurumi</button>
+    </nav>
+  </header>
+
+  <main class="catalogo" id="catalogo"></main>
+
+  <footer class="rodape">
+    <div class="rodape-grid">
+      <div>
+        <strong>PONTO AFETO</strong>
+        <p>Peças artesanais em crochê sob encomenda.</p>
+      </div>
+      <div>
+        <p class="titulo-rodape">NAVEGAR</p>
+        <a href="#" onclick="filtrar('Tudo')">Tudo</a>
+        <a href="#" onclick="filtrar('Casacos')">Roupas</a>
+        <a href="#" onclick="filtrar('Bolsas')">Bolsas</a>
+        <a href="#" onclick="filtrar('Amigurumi')">Amigurumi</a>
+      </div>
+      <div>
+        <p class="titulo-rodape">CONTATO</p>
+        <a href="https://www.instagram.com/ponto_afeto0/" target="_blank">@ponto_afeto0</a>
+        <a id="whats1" target="_blank">(11) 91305-8944</a>
+        <a id="whats2" target="_blank">(11) 93081-6339</a>
+      </div>
+    </div>
+    <p class="copy">© 2026 Ponto Afeto · Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
